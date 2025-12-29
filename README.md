@@ -2,23 +2,31 @@
 
 ## Aim
 
-This project aims to deliver Production grade
-Utilities APIs to Internal teams
+Internal API surface for common DevOps utilities, intended for internal teams:
 
 - AWS Resources APIs
 - Metrics
-- Log Analytics
+- Log Analysis
 
 ## Usage
 
-'git clone <>'
+```bash
+git clone <repo-url>
+cd devops-utilities-api
+```
 
-### activate a setup python enviroment
-python3.11 -m venv venv
+### setup python environment
+```bash
+python3.14 -m venv venv
 source venv/bin/activate
+```
 
 ### install requirements
+```bash
 pip install -r requirements.txt
+```
 
-###
+### run application
+```bash
 python main.py
+```
